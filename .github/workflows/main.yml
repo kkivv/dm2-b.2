@@ -9,7 +9,7 @@ on:
 
 jobs:
   iphone:
-    runs-on: macos-26
+    runs-on: runs-on: macos-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
